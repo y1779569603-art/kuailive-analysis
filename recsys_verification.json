@@ -1,0 +1,9 @@
+{
+  "candidate_uniqueness": "passed",
+  "historical_popularity_and_user_count": "passed",
+  "cold_fallback": "passed",
+  "temporal_cutoffs": "passed",
+  "top5_slot_reconciliation": "passed",
+  "all_auc_rank_sum": "passed",
+  "all_ndcg_independent_sql": "passed"
+}

@@ -1,0 +1,18 @@
+{
+  "click_rows": 4909515,
+  "comment_rows": 196526,
+  "gift_rows": 72646,
+  "like_rows": 179311,
+  "negative_rows": 12705835,
+  "room_rows": 11819964,
+  "streamer_rows": 452621,
+  "user_rows": 23772,
+  "dim_room_rows": 11613708,
+  "repeated_room_ids": 206125,
+  "room_category_conflicts": 0,
+  "room_streamer_conflicts": 0,
+  "room_invalid_duration": 0,
+  "click_join_rows": 4909515,
+  "click_unmatched_rooms": 0,
+  "click_streamer_mismatch": 0
+}

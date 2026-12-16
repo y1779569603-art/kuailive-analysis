@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/
+outputs/
+tmp*/
+.env*
+.vscode/
+.idea/
+*.duckdb*
+*.parquet
+*.xlsx
+*.zip
+*.part
+user_detail.csv
+recsys_sample_users.csv
+analysis_data.json

@@ -1,0 +1,11 @@
+{
+  "raw_event_totals": "passed",
+  "beijing_midnight": "passed",
+  "exact_watch_ms": "passed",
+  "room_join": "passed",
+  "censored_retention": "passed",
+  "attribution_reconciliation": "passed",
+  "excel_values_and_cached_formulas": "passed",
+  "excel_detail_totals": "passed",
+  "excel_error_scan": "passed"
+}
